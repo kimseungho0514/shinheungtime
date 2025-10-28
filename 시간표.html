@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>시간표 알리미</title>
+  <link rel="stylesheet" href="시간표.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📚 우리 학교 시간표</h1>
+
+    <div class="selector">
+      <label>학년:</label>
+      <select id="gradeSelect">
+        <option value="1">1학년</option>
+        <option value="2">2학년</option>
+        <option value="3">3학년</option>
+      </select>
+
+      <label>반:</label>
+      <select id="classSelect">
+        <option value="1">1반</option>
+        <option value="2">2반</option>
+        <option value="3">3반</option>
+        <option value="4">4반</option>
+        <option value="5">5반</option>
+        <option value="6">6반</option>
+        <option value="7">7반</option>
+        <option value="8">8반</option>
+        <option value="9">9반</option>
+      </select>
+      <button id="loadBtn">불러오기</button>
+    </div>
+
+    <table id="timetable">
+      <thead>
+        <tr>
+          <th>교시</th>
+          <th>월</th>
+          <th>화</th>
+          <th>수</th>
+          <th>목</th>
+          <th>금</th>
+        </tr>
+      </thead>
+      <tbody id="timetableBody">
+        <!-- JS에서 자동으로 채움 -->
+      </tbody>
+    </table>
+
+    <button id="editBtn">수정하기</button>
+  </div>
+
+  <!-- 수정 화면 -->
+  <div id="editPage" class="hidden">
+    <h2>시간표 수정 페이지</h2>
+    <p>비밀번호를 입력하세요:</p>
+    <input type="password" id="passwordInput" placeholder="비밀번호 입력">
+    <button id="passwordCheckBtn">확인</button>
+
+    <div id="editSection" class="hidden">
+      <label>학년:</label>
+      <select id="editGradeSelect">
+        <option value="1">1학년</option>
+        <option value="2">2학년</option>
+        <option value="3">3학년</option>
+      </select>
+
+      <label>반:</label>
+      <select id="editClassSelect">
+        <option value="1">1반</option>
+        <option value="2">2반</option>
+        <option value="3">3반</option>
+        <option value="4">4반</option>
+        <option value="5">5반</option>
+        <option value="6">6반</option>
+        <option value="7">7반</option>
+        <option value="8">8반</option>
+        <option value="9">9반</option>
+      </select>
+
+      <table id="editTable">
+        <thead>
+          <tr>
+            <th>교시</th>
+            <th>월</th>
+            <th>화</th>
+            <th>수</th>
+            <th>목</th>
+            <th>금</th>
+          </tr>
+        </thead>
+        <tbody id="editBody">
+          <!-- JS에서 자동으로 생성 -->
+        </tbody>
+      </table>
+      <button id="saveBtn">저장</button>
+      <button id="backBtn">돌아가기</button>
+    </div>
+  </div>
+
+  <script src="시간표.js"></script>
+</body>
+</html>
